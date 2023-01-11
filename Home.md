@@ -1,3 +1,11 @@
 Hi, I am Jun Hyuk Park.
 I am a third-year Bioinformatics & Computational Biology specialist, Computer Science Specialist and Physiology minor student.
 Email:[jjunhyuk.park@mail.utoronto.ca](mailto:jjunhyuk.park@mail.utoronto.ca)
+
+# Journal
+* ## General course prep
+* ## R Basics
+* ## Bioinfo Basics
+# Assignments
+* ## Accounts set up
+# Insights
