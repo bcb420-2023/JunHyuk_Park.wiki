@@ -37,9 +37,11 @@ Estimate working time: 3 hours
 
        `junhyukpark_bcb420_image   latest    773ca7d894fd   2 weeks ago   4.95GB`
     
-    4. Create a container.
+    4. Created a container.
    
-       `docker run -d -e PASSWORD=1 -v "${pwd}:/home/rsutdio/projects" -p 8787:8787 junhyukpark_bcb420_image`
+       `$ docker run -d -e PASSWORD=1 -v "${pwd}:/home/rsutdio/projects" -p 8787:8787 junhyukpark_bcb420_image`
 
 7. Documented my progress as a new entry in my journal.
+
+[My journal](https://github.com/bcb420-2023/JunHyuk_Park/wiki/Accounts-Set-up)
 
