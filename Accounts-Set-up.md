@@ -2,6 +2,8 @@
 
 Estimate working time: 3 hours
 
+Took 3 hours. Completed on January 11th.
+
 1. Submitted issue in the Student Wiki repo with your github name to be added to the organization : 
 [Github issue](https://github.com/bcb420-2023/Student-wiki/issues/3)
 
