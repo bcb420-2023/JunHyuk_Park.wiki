@@ -9,3 +9,6 @@ Email:[jjunhyuk.park@mail.utoronto.ca](mailto:jjunhyuk.park@mail.utoronto.ca)
 # Assignments
 * ## [Accounts set up](https://github.com/bcb420-2023/JunHyuk_Park/wiki/Accounts-Set-up)
 # Insights!
+
+
+[[Category:BCB420-2023_Journal]]
