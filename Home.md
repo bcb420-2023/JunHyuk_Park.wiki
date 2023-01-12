@@ -7,5 +7,5 @@ Email:[jjunhyuk.park@mail.utoronto.ca](mailto:jjunhyuk.park@mail.utoronto.ca)
 * ## R Basics
 * ## Bioinfo Basics
 # Assignments
-* ## Accounts set up
-# Insights
+* ## [Accounts set up](https://github.com/bcb420-2023/JunHyuk_Park/wiki/Accounts-Set-up)
+# Insights!
