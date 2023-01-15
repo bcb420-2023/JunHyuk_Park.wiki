@@ -3,7 +3,7 @@ I am a third-year Bioinformatics & Computational Biology specialist, Computer Sc
 Email:[jjunhyuk.park@mail.utoronto.ca](mailto:jjunhyuk.park@mail.utoronto.ca)
 
 # Journal
-* ## General course prep
+* ## [General course prep](https://github.com/bcb420-2023/JunHyuk_Park/wiki/General-Course-Prep)
 * ## R Basics
 * ## Bioinfo Basics
 # Assignments
