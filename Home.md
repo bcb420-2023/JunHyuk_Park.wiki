@@ -4,7 +4,7 @@ Email:[jjunhyuk.park@mail.utoronto.ca](mailto:jjunhyuk.park@mail.utoronto.ca)
 
 # Journal
 * ## [General course prep](https://github.com/bcb420-2023/JunHyuk_Park/wiki/General-Course-Prep)
-* ## R Basics
+* ## [R Basics](https://github.com/bcb420-2023/JunHyuk_Park/wiki/R-Basics)
 * ## [Bioinfo Basics](https://github.com/bcb420-2023/JunHyuk_Park/wiki/Bioinfo-Basics)
 # Assignments
 * ## [Accounts set up](https://github.com/bcb420-2023/JunHyuk_Park/wiki/Accounts-Set-up)
