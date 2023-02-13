@@ -31,4 +31,4 @@ I applied normalization factors on dataset using DGEList.
 ### Objective: Interpretation of dataset result.
 
 ## References
-Cavé H, Strullu M, Caye A, Arfeuille C, https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE198919, 
+Cavé H, Strullu M, Caye A, Arfeuille C. https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE198919. APHP Hôpital Robert Debré. 2022. 
