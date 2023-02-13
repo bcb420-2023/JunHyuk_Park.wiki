@@ -8,6 +8,7 @@ Email:[jjunhyuk.park@mail.utoronto.ca](mailto:jjunhyuk.park@mail.utoronto.ca)
 * ## [Bioinfo Basics](https://github.com/bcb420-2023/JunHyuk_Park/wiki/Bioinfo-Basics)
 # Assignments
 * ## [Accounts set up](https://github.com/bcb420-2023/JunHyuk_Park/wiki/Accounts-Set-up)
+* ## [Assignment 1: Data set selection and initial processing](https://github.com/bcb420-2023/JunHyuk_Park/wiki/Assignment-1---Data-set-selection-and-initial-Processing)
 # [Insights!](https://github.com/bcb420-2023/JunHyuk_Park/wiki/Insights!)
 
 
