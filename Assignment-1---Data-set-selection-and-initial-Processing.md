@@ -30,5 +30,7 @@ I applied normalization factors on dataset using DGEList.
 
 ### Objective: Interpretation of dataset result.
 
+I created a counts per million(CPM) boxplot using cpm function of edgeR package. Then I created a density plot of CPM for every sample then filtered out outliers. I also created multidimensional plot to compare the counts clearly. Finally, I created a biological coefficient of variation plot and mean-variance relation plot to see how much variation is in the samples of the dataset.
+
 ## References
 Cavé H, Strullu M, Caye A, Arfeuille C. https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE198919. APHP Hôpital Robert Debré. 2022. 
