@@ -9,6 +9,7 @@ Email:[jjunhyuk.park@mail.utoronto.ca](mailto:jjunhyuk.park@mail.utoronto.ca)
 # Assignments
 * ## [Accounts set up](https://github.com/bcb420-2023/JunHyuk_Park/wiki/Accounts-Set-up)
 * ## [Assignment 1: Data set selection and initial processing](https://github.com/bcb420-2023/JunHyuk_Park/wiki/Assignment-1---Data-set-selection-and-initial-Processing)
+* ## [G:Profiler](https://github.com/bcb420-2023/JunHyuk_Park/wiki/G:Profiler)
 # [Insights!](https://github.com/bcb420-2023/JunHyuk_Park/wiki/Insights!)
 
 
