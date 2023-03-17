@@ -14,11 +14,11 @@ First, I created a MDS plot of RNAseq like the one in assignment 1. Then, I crea
 
 **Objective: Over-representation, set enrichment analysis on differentially expressed genes.**
 
-I used edgeR::glmQLFit method to identify upregulated and downregulated set of genes. I chose this method because it was accessible through R packages. I used GO molecular function, GO cellular component, GO biological process as annotation data. The version of them was 2022-12-04. From the set enrichment analysis, 1043 genes were returned. The gene sets returned from the set enrichment analysis on upregulated genes and downregulated genes were different.
+I used edgeR::glmQLFit method to identify upregulated and downregulated set of genes. I chose this method because it was accessible through R packages. I used GO molecular function, GO cellular component and GO biological process as annotation data. The version of them was 2022-12-04. From the set enrichment analysis, 1043 genes were returned. The gene sets returned from the set enrichment analysis on upregulated genes and downregulated genes were different. In the whole genes analysis, the most significant biological terms were cytoplasm, protein binding, cytosol and immune system process. In upregulated genes analysis, similar biological terms were returned. In the downregulated genes, the most biological terms were regulation of cellular process, cytoplasm, anatomical structure morphogenesis. Overall, many significant molecular function, cellular component and biological process by the analysis.
 
 # 3. Interpretation
 
-The genes expressed differentially between JMML and control samples included the oncogenes of JMML, known to contribute to the onset of JMML.<sup>[1]</sup>
+The genes expressed differentially between JMML and control samples included the oncogenes of JMML, known to contribute to the onset of JMML.<sup>[1]</sup> Several genes such as NF1, Ras family and PTPN11 are usually used to diagnose JMML.<sup>[1]</sup> In the over-representation analysis, these oncogenes were found in differentially expressed genes. In the beyond of this assignment, we can compare this result with other research dataset on JMML. We can also try different thresholds and set enrichment dataset which will result different gene sets..
 
 [1] Bos JL. ras oncogenes in human cancer: a review. Cancer Res. 1989 Sep 1;49(17):4682-9. Erratum in: Cancer Res 1990 Feb 15;50(4):1352.
 
