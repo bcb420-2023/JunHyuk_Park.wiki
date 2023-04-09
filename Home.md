@@ -11,6 +11,7 @@ Email:[jjunhyuk.park@mail.utoronto.ca](mailto:jjunhyuk.park@mail.utoronto.ca)
 * ## [Assignment 1: Data set selection and initial processing](https://github.com/bcb420-2023/JunHyuk_Park/wiki/Assignment-1---Data-set-selection-and-initial-Processing)
 * ## [G:Profiler](https://github.com/bcb420-2023/JunHyuk_Park/wiki/G:Profiler)
 * ## [Assignment 2: Differential Gene expression and Preliminary ORA](https://github.com/bcb420-2023/JunHyuk_Park/wiki/Assignment-2-Differential-Gene-expression-and-Preliminary-ORA)
+* ## [Assignment 3: Data set Pathway and Network Analysis](https://github.com/bcb420-2023/JunHyuk_Park/wiki/Assignment-3-Data-set-Pathway-and-Network-Analysis)
 # [Insights!](https://github.com/bcb420-2023/JunHyuk_Park/wiki/Insights!)
 
 
