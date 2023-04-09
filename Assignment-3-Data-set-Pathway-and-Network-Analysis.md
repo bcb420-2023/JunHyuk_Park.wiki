@@ -20,7 +20,12 @@ Cytoscape is an open source software platform for visualization of complex data 
 
 **Objective: Interpret the result of non-thresholded GSEA and compare with initial data.**
 
-Some of the non-thresholded GSEA support the pathology of Juven
+Some of the pathways returned from non-thresholded GSEA supports the pathology of JMML. One of the pathways returned in non-thresholded GSEA was Heme biosyntehsis which is upregulated in most of leukemia cases in clinical cases. Also the initial data showed a global hypermethylation in JMML samples compared to healthy samples, affecting some specific pathways. Most of these specific pathways groups were found again in GSEA results.
 
-R package referneces:
+I had many errors when I was running non-thresholded GSEA. EnrichmentBrowser GSEA had really strict requirements in terms of format. I had to make data structure transformation to follow this required format. It was also difficult to run Cytoscape in R using RCy3 because it is not R package but sort of API to run Cytoscape outside of R and pulling network analysis from it. I was able to fix these issues with reading RCy3 and Cytoscape documentation thoroughly.
+
+R package references:
 Geistlinger L, Csaba G, Zimmer R (2016). “Bioconductor's EnrichmentBrowser: seamless navigation through combined results of set- & network-based enrichment analysis.” BMC Bioinformatics, 17, 45
+
+Article references:
+Cavé H, Strullu M, Caye A, Arfeuille C. https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE198919
